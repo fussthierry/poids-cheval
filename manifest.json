@@ -1,0 +1,18 @@
+{
+  "name": "Poids du cheval",
+  "short_name": "Poids cheval",
+  "description": "Par OpenIAVet & horse4hoof. Estimation du poids du cheval (formule de Martin-Rosset, IFCE) et suivi de son évolution.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#173a34",
+  "theme_color": "#173a34",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
